@@ -66,6 +66,7 @@
     "start:promisc": "vite --host",
     "start:windows": "VITE_LOCALHOST=localmac vite --host 0.0.0.0",
     "start": "vite",
+    "start:127": "vite --host 127.0.0.1",
     "test:ci:2": "vitest --run --silent src/test/completenessTests/* src/test/functionalFlowTests/*",
     "test:ci:3": "vitest --run --silent src/all-screens/*",
     "test:ci": "VITEST_MAX_THREADS=4 VITEST_MIN_THREADS=4 vitest --exclude 'src/{test/completenessTests,test/functionalFlowTests,all-screens}/*' --run --silent",

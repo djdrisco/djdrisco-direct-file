@@ -17,6 +17,7 @@ import { PriorYearTaxReturnCard } from './TaxReturnCard/PriorYearTaxReturnCard.j
 import { useAppSelector } from '../redux/hooks.js';
 import { selectCurrentTaxReturnCreate } from '../redux/slices/tax-return/taxReturnSlice.js';
 import { useNavigate } from 'react-router-dom';
+import SystemAlertDaveVersion from './SystemAlertDaveVersion/SystemAlertAggregator.js';
 
 const Home = () => {
   const { taxReturns, currentTaxReturnId, isFetching, fetchSuccess } = useContext(TaxReturnsContext);
@@ -45,6 +46,7 @@ const Home = () => {
       <PageTitle redactedTitle={redacted} large>
         <BareContentDisplay i18nKey='home.header' />
       </PageTitle>
+      <SystemAlertDaveVersion />
       <SystemAlertAggregator />
       {(isFetching || fetchSuccess) && (
         <GridContainer className='margin-top-5'>

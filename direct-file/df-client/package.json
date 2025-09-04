@@ -11,6 +11,7 @@
   "scripts": {
     "prestart": "npm install",
     "start": "cd df-client-app && npm start",
+    "start:127": "cd df-client-app && npm run start:127",
     "build": "cd df-client-app && npm run build",
     "build:development": "cd df-client-app && npm run build:development",
     "clean": "rm -rf node_modules; rm -rf **/node_modules; rm -rf **/dist; rm **/tsconfig.tsbuildinfo",
